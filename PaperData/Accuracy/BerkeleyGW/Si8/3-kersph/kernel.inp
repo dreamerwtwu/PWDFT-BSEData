@@ -1,0 +1,10 @@
+number_cond_bands 79
+number_val_bands 16
+
+screening_semiconductor
+spherical_truncation
+coulomb_truncation_radius 5
+#cell_box_truncation
+
+no_symmetries_coarse_grid
+#extended_kernel

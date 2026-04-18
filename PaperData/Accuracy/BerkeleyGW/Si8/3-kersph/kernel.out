@@ -1,0 +1,291 @@
+
+ BerkeleyGW version 4.0
+ BSE/Kernel code, Complex version, run on 19-Mar-2026 at 21:53:10 +0800
+
+                                                                 ..o.          
+                                                                .oxxo.         
+                                                               .oxxxxo...      
+                                                               oxxxxxxo.       
+                                                              .oxxxxxxx.       
+                                                              .ooooooxxo..     
+                                                              .oooooooxo..     
+                                                              .oooooxxo...     
+                                                       .........oxooo......    
+                                                 ............................  
+                                             ................................. 
+                                          .................................... 
+           .          ..oo. ....  .................................oooxxxxxxxo.
+     .............oxxxx@ox@@@x@x.....................o...........ooooooooooxx. 
+    .o.........oox@x.oo........xxx@@............ooxxxxo..........ooooxxxxxoxo  
+    .x........x@xxo...............o@xxo........oxxx@@@xoooooooooooooooxxxo...  
+    .o......ox@@o..................oox@o.....ooxxx@xoooxxxxxxxoooooooooooo.... 
+    o..ooooo@@xoooo....ooo...........x@o.....ooxxxxo   .oxxxxxxxxxxooooooo.... 
+    . .oooo@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@....ooooox.     .oxx@@@@@xxoo........ 
+      .ooooxxxxxxxooooooxooooooooooooooxo...oooooxx.        ..ox@xxxoo.........
+      .ooooooxxxx@xoooooooooooooxxoooooooooooxxxxx.            .oxxooooooooxxo.
+     .oooooxxxxx@@@xxxxxxxxxxxxxxxxxxxxxxxxoxxxxo.                .oxxxxxxxxo. 
+   ....oooxxxxx@@@xo..oxxx@@@@@@xxxxoxxoooooooxx.                  .oxxxoo..   
+  .....ooxxxx@@xo.       ........    .ooooooooxxo                              
+  ..oooxxxx@@@o                       .oooooooxoo.                             
+  ....oxooxxxxx.                       .ooo..oooo.                             
+  .....o.ooxxxxxo.                     .oooooooxo.                             
+ ......ooooxxxxxxo.                     .ooooooxoo..                           
+........ooxxxxxxxo..                     .o....oxoo...                         
+.......ooooxxxxxxxo.                     ........oooo.                         
+.ooooooo..ooxxxxoooo.                    .........ooo...                       
+..oxo...ooooxxxoooo..                    .ooo......oooo...                     
+  .ooooo....o.                            .oxxxoo....ooo....                   
+    .oooooo...                              ...ooooo...ooo..                   
+       ...                                     .oo.......                      
+                                               ....ooo...                      
+                      __              __                                       
+ ______              [  |            [  |                 ._____  _          _ 
+|_   _ \              | |  _          | |                /  ___ \| |        | |
+  | |_) | .---.  _. _.| | / |  .---.  | | .---.  _    _ / /    \_|\ \  /\  / / 
+  |  __'./ /__\\[ /`\_| '' <  / /__\\ | |/ /__\\| \  | | |   _____ \ \/  \/ /  
+ _| |__| | \__. | |   | |`\ \ | \___. | || \___. \ \/ / \ \.___| |  \  /\  /   
+|_______/ \.__./[_]  [__|  \_] \.__./[___]\.__./  \  /   \.____./    \/  \/    
+                                                  / /                          
+                                                 /_/                           
+ --------------------------------------------------------------------------------
+ Please cite the main BerkeleyGW paper when using results from this calculation:
+
+ Jack Deslippe, Georgy Samsonidze, David A. Strubbe, Manish Jain, Marvin L.
+ Cohen, and Steven G. Louie, "BerkeleyGW: A Massively Parallel Computer Package
+ for the Calculation of the Quasiparticle and Optical Properties of Materials
+ and Nanostructures," Comput. Phys. Commun. 183, 1269 (2012)
+
+ Aditionally, PLEASE CITE ALL PAPERS REPORTED AT THE END OF THIS CALCULATION.
+ --------------------------------------------------------------------------------
+
+ Running MPI version (parallel)
+ Running with 64 MPI task(s)
+ Using OpenMP. Number of threads per MPI task: 1
+
+ Compilation flags:
+ - Compiler: INTEL
+ - Para. flags: MPI, OMP
+ - Math  flags: USESCALAPACK, UNPACKED, USEFFTW3, HDF5
+ - Debug flags: 
+
+ Calculating the kernel only for (v,c)->(v',c') transitions.
+ 
+ Running with verbosity level 1 (default).
+
+ We are doing a calculation with zero exciton momentum
+
+
+ Running with semiconductor screening
+
+ We are communicating via MPI
+
+ We will not reuse wavefunction FFTs.
+ We are using a truncated Coulomb interaction: spherical
+ r_cut =   5.000000 Bohr
+ Highest occupied band (coarse grid) = 16
+ Valence max    (coarse grid) = 7.515345 eV
+ Conduction min (coarse grid) = 7.915858 eV
+ Middle energy  (coarse grid) = 7.715601 eV
+ Fermi  energy  (coarse grid) = 7.715601 eV
+
+ No symmetries used in the coarse grid sampling
+
+ Parallelization strategy: (k,c)^2
+ - Breaking transitions into (v)^2 blocks
+ - Distributing each block with (k,c)^2 transitions to blocks of processors
+ Parallelizing calculation with blocks and pools:
+ - Number of transitions per block: 6241
+ - Number of MPI ranks per block: 64
+ - Number of transitions per MPI rank: 100
+
+ Memory available: 15473.6 MB per PE
+ Memory required for execution: 728.4 MB per PE
+ Extra memory required for vcoul: .0 MB per PE
+ 
+ Started reading wavefunctions (WFN_co) with 95 state(s) at 21:53:12.
+ [ 21:53:12 |   0% ] state  1 / 95.
+ [ 21:53:12 |   2% ] state  3 / 95, remaining: 1 s.
+ [ 21:53:12 |   9% ] state 10 / 95, remaining: 0 s.
+ [ 21:53:12 |  19% ] state 19 / 95, remaining: 0 s.
+ [ 21:53:12 |  29% ] state 29 / 95, remaining: 0 s.
+ [ 21:53:12 |  39% ] state 38 / 95, remaining: 0 s.
+ [ 21:53:12 |  49% ] state 48 / 95, remaining: 0 s.
+ [ 21:53:12 |  59% ] state 57 / 95, remaining: 0 s.
+ [ 21:53:12 |  69% ] state 67 / 95, remaining: 0 s.
+ [ 21:53:12 |  79% ] state 76 / 95, remaining: 0 s.
+ [ 21:53:12 |  89% ] state 86 / 95, remaining: 0 s.
+ [ 21:53:12 |  99% ] state 95 / 95, remaining: 0 s.
+ Finished reading wavefunctions (WFN_co) at 21:53:12.
+ Elapsed time: 0 s.
+ 
+
+ Crystal wavefunctions read from file WFN_co:
+ - Number of k-points in WFN_co: 1
+ - Number of k-points in the full BZ of WFN_co: 1
+ 
+ GPU acceleration is : DISABLED
+ 
+ Algorithms used:
+ - mtxel : CPU_ALGO
+ - w_sum : CPU_ALGO
+ - g_sum : CPU_ALGO
+
+ Calculation parameters:
+ - This is a Bethe-Salpeter-equation calculation.
+ - Cutoff of the bare Coulomb interaction (Ry): 100.00
+ - Cutoff of the screened Coulomb interaction (Ry): 50.00
+ - Number of G-vectors up to the bare int. cutoff: 17941
+ - Number of G-vectors up to the screened int. cutoff: 6403
+ - Number of valence bands: 16
+ - Number of conduction bands: 79
+ - Number of spins: 1
+ - Number of spinors: 1
+ 
+ Epsilon matrix for q->0 read from eps0mat.h5:
+ - Number of q-points: 1
+ - Dielectric cutoff (Ry): 50.00
+
+
+ Calculating Coulomb potential.
+ Note: for G=0: setting q0 =  0.000000  0.000000  0.000000
+ 
+ Started calculation of matrix elements with 100 blocked transition(s) at 21:53:14.
+ [ 21:53:14 |   0% ] blocked transition   1 / 100.
+ [ 21:58:26 |   2% ] blocked transition   3 / 100, remaining: 385 s.
+ [ 21:58:49 |   9% ] blocked transition  10 / 100, remaining: 315 s.
+ [ 21:59:22 |  19% ] blocked transition  20 / 100, remaining: 273 s.
+ [ 21:59:55 |  29% ] blocked transition  30 / 100, remaining: 237 s.
+ [ 22:00:28 |  39% ] blocked transition  40 / 100, remaining: 203 s.
+ [ 22:01:01 |  49% ] blocked transition  50 / 100, remaining: 169 s.
+ [ 22:01:33 |  59% ] blocked transition  60 / 100, remaining: 136 s.
+ [ 22:02:06 |  69% ] blocked transition  70 / 100, remaining: 102 s.
+ [ 22:02:39 |  79% ] blocked transition  80 / 100, remaining: 69 s.
+ [ 22:03:11 |  89% ] blocked transition  90 / 100, remaining: 36 s.
+ [ 22:03:42 |  99% ] blocked transition 100 / 100, remaining: 3 s.
+ Finished calculation of matrix elements at 22:03:45.
+ Elapsed time: 632 s.
+ 
+ Expected size of the BSE matrices:
+   bsemat.h5: 98.754 MB
+ 
+ 
+ Frobenius norm of the matrices per spin:
+ - Head :  3.555277766926E+0001
+ - Wing :  0.000000000000E+0000
+ - Body :  6.689182715257E+0001
+ - X    :  1.052683584269E+0002
+ 
+
+********************************************************************************
+*                                                                              *
+* Your calculation employed methods and algorithms published in peer-reviewed  *
+* papers. Please, cite the following references to give proper credit to their *
+*          authors and help support future development of BerkeleyGW.          *
+*                                                                              *
+********************************************************************************
+
+ J. Deslippe, G. Samsonidze, D. A. Strubbe, M. Jain, M. L. Cohen, and S. G.
+ Louie, BerkeleyGW: A Massively Parallel Computer Package for the Calculation
+ of the Quasiparticle and Optical Properties of Materials and Nanostructures,
+ Computer Physics Communications 183, 1269 (2012).
+
+ M. Rohlfing and S. G. Louie, Electron-Hole Excitations and Optical Spectra
+ from First Principles, Phys. Rev. B 62, 4927 (2000).
+
+********************************************************************************
+
+ 
+                             CPU (s)        WALL (s)          #
+ 
+ INPUT:          (min.)        1.250           1.862          1
+                 (PE 0)        1.962           2.068
+                 (max.)        1.962           2.071
+ EPSCOPY:        (min.)        0.830           1.585          1
+                 (PE 0)        0.954           1.589
+                 (max.)        1.032           1.591
+ GENWF:          (min.)        5.249           5.255        100
+                 (PE 0)        6.374           6.374
+                 (max.)        7.297           7.307
+ EXCWF:          (min.)        0.000           0.000          0
+                 (PE 0)        0.000           0.000
+                 (max.)        0.000           0.000
+ MTXEL:          (min.)      580.671         624.336        100
+                 (PE 0)      623.780         625.191
+                 (max.)      623.780         625.365
+ FULLBZ:         (min.)        0.000           0.000          2
+                 (PE 0)        0.000           0.001
+                 (max.)        0.001           0.001
+ BSEWRITE:       (min.)        0.176           0.691          1
+                 (PE 0)        0.293           0.691
+                 (max.)        0.448           0.691
+ MTXEL Setup:    (min.)        0.042           0.553          2
+                 (PE 0)        0.654           0.676
+                 (max.)        0.680           0.684
+ MTXEL Vcoul:    (min.)        0.021           0.017        101
+                 (PE 0)        0.027           0.025
+                 (max.)        0.035           0.041
+ MTXEL W:        (min.)        0.835           0.789       6403
+                 (PE 0)        0.851           0.867
+                 (max.)        0.879           0.942
+ MTXEL W-Sum:    (min.)      283.451         283.584       6503
+                 (PE 0)      285.412         285.595
+                 (max.)      293.970         294.178
+ MTXEL FFT Dir:  (min.)        7.436           7.446        100
+                 (PE 0)        7.966           7.982
+                 (max.)        8.268           8.282
+ MTXEL High G:   (min.)        0.094           0.095          1
+                 (PE 0)        0.095           0.095
+                 (max.)        0.123           0.123
+ MTXEL FFT X:    (min.)       75.299          75.373        100
+                 (PE 0)       91.963          92.062
+                 (max.)       95.647          95.737
+ MTXEL BSEX:     (min.)        0.542           0.545        100
+                 (PE 0)        0.676           0.678
+                 (max.)        0.733           0.734
+ MTXEL INDEX:    (min.)        0.007           0.007          1
+                 (PE 0)        0.007           0.008
+                 (max.)        0.018           0.018
+ MTXEL EPSHEAD:  (min.)        0.000           0.000          1
+                 (PE 0)        0.000           0.000
+                 (max.)        0.000           0.000
+ MTXEL EPSREAD:  (min.)        0.432           0.389       6403
+                 (PE 0)        0.441           0.419
+                 (max.)        0.625           0.621
+ MTXEL EPSOPEN:  (min.)        0.000           0.000          0
+                 (PE 0)        0.000           0.000
+                 (max.)        0.000           0.000
+ MTXEL G SUM:    (min.)        1.241           1.247        100
+                 (PE 0)        1.590           1.590
+                 (max.)        5.230           5.241
+ MTXEL COMM:     (min.)      176.074         216.199       6400
+                 (PE 0)      224.177         225.255
+                 (max.)      224.177         227.285
+ BSEWRITE COMM:  (min.)        0.005           0.069          1
+                 (PE 0)        0.005           0.070
+                 (max.)        0.070           0.070
+ BSEWRITE I/O:   (min.)        0.105           0.619          1
+                 (PE 0)        0.286           0.619
+                 (max.)        0.377           0.620
+ MTXEL FFT CC:   (min.)        2.413           2.420        100
+                 (PE 0)        2.985           2.992
+                 (max.)        3.265           3.273
+ MTXEL FFT VV:   (min.)        4.941           4.952        100
+                 (PE 0)        4.980           4.989
+                 (max.)        5.134           5.130
+ MTXEL FIND:     (min.)        0.217           0.223        100
+                 (PE 0)        0.254           0.261
+                 (max.)        0.273           0.278
+ MTXEL ALLOC:    (min.)        0.000           0.000        100
+                 (PE 0)        0.000           0.000
+                 (max.)        0.000           0.002
+ MTXEL FFTBOX:   (min.)        0.001           0.000        100
+                 (PE 0)        0.002           0.004
+                 (max.)        0.006           0.011
+ MTXEL FFT VC:   (min.)       75.298          75.372        100
+                 (PE 0)       91.962          92.062
+                 (max.)       95.645          95.736
+ 
+ TOTAL:          (min.)      590.513         636.050
+                 (PE 0)      633.498         636.050
+                 (max.)      633.498         636.212
+ 

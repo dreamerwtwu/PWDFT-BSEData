@@ -1,0 +1,21 @@
+number_bands 95
+bare_coulomb_cutoff 50
+dont_use_vxcdat
+screening_semiconductor
+
+
+
+band_index_min 1
+band_index_max 95
+#cell_box_truncation
+
+spherical_truncation
+coulomb_truncation_radius 5.0
+#Bohr
+write_vcoul
+
+frequency_dependence 0
+exact_static_ch 1
+begin kpoints
+  0.000000000  0.000000000  0.000000000  1.0
+end
