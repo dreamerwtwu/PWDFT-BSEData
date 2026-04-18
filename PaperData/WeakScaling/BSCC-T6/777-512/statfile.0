@@ -1,0 +1,288 @@
+mpirank = 0               
+mpisize = 512             
+Time for reading the raw input file is 0.00127035 [s]
+
+UPF_File is not defined. 
+Use the old format of pseudopotential by defininig PeriodTable in the input file.
+This option will become deprecated in the future
+
+*********************************************************************
+Common information
+*********************************************************************
+
+Super cell                           = +5.29137498e+01 +5.29137498e+01 +5.29137498e+01 
+Grid Wavefunction                    = 76              76              76              
+Grid Density                         = 76              76              76              
+Mixing dimension                     = 8               
+Mixing variable                      = potential       
+Mixing type                          = broyden         
+Mixing Steplength                    = +7.00000000e-01 
+Temperature                          = +1.00000000e-04 [K]   
+Extra states                         = 1372            
+Smearing scheme                      = FD              
+PeriodTable File                     = LiHHGH.bin      
+Pseudo Type                          = HGH             
+PW Solver                            = PPCG            
+XC Type                              = XC_LDA_XC_TETER93
+SCF Outer Tol                        = +1.00000000e-08 
+SCF Outer MaxIter                    = 1000            
+SCF Free Energy Per Atom Tol         = +1.00000000e-04 
+Eig Min Tolerence                    = +1.00000000e-09 
+Eig Tolerence                        = +1.00000000e-12 
+Eig MaxIter                          = 3               
+Eig Tolerance Dyn                    = false   
+Num unused state                     = 0               
+EcutWavefunction                     = +1.00000000e+01 
+Density GridFactor                   = +1.00000000e+00 
+Use Atom Density                     = false   
+Use VLocal                           = false   
+RestartDensity                       = false   
+RestartWfn                           = false   
+OutputDensity                        = false   
+OutputPotential                      = false   
+Number of Extra Electron             = 0               
+
+*********************************************************************
+PWDFT information
+*********************************************************************
+
+SCF Phi MaxIter                      = 10              
+SCF Phi Tol                          = +1.00000000e-06 
+Hybrid ACE                           = true    
+Hybrid DF                            = false   
+Hybrid Active Init                   = false   
+Hybrid Mixing Type                   = nested          
+Hybrid DF Num Mu                     = +6.00000000e+00 
+Hybrid DF Num GaussianRandom         = +2.00000000e+00 
+Hybrid DF Tolerance                  = +1.00000000e-20 
+EXX div type                         = 1               
+Subblock size (sbSize) in PPCG       = 1               
+
+*********************************************************************
+PWDFT GW
+*********************************************************************
+
+GW                                   = true    
+BSE                                  = true    
+Nv_oper                              = 1372            
+Nc_oper                              = 1372            
+Nv_ener                              = 1372            
+Nc_ener                              = 1372            
+Frequency_Dependence                 = COHSEX          
+Coulomb_Screen                       = Semiconductor   
+Write_Vcoul                          = false   
+Use GW Isdf                             = true    
+Use BSE Isdf                             = true    
+Use Rand WFN                             = true    
+Isrestart                            = false   
+Isdf_method                          = Kmeans          
+Iscauchy                             = true    
+Vcrank_ratio                         = 6               
+Vsrank_ratio                         = 6               
+Ssrank_ratio                         = 6               
+Maxiterkmeans_GW_ISDF                = 5               
+Tolerancekmeans_GW_ISDF              = +1.00000000e-05 
+Num_Valence_BSE                      = 1372            
+Num_Conduction_BSE                   = 1372            
+BSE_Method                           = TDA             
+Optical_Dipole                       = momentum        
+EigenSolver_BSE                      = LOBPCG          
+EigenSolver_BSE                      = 64              
+
+XC_LDA_XC_TETER93  XCId = 20
+
+Spinor setup finished.
+Eigensolver setup finished .
+SCF setup finished .
+! Total time for the SCF iteration = 1.9446015e-06 [s]
+Time for Coulomb interaction       = 0.0043265857  [s]
+rkvc8704
+rkvs11776
+Time for ISDFvc      = 10.629323  [s]
+Time for ISDFvs      = 15.243735  [s]
+Time for ISDFtot      = 25.873058  [s]
+Time for  FFTR2C after ISDF       = 0.40883612  [s]
+Time for  FFTR2C construct psimurv      = 0.26858468  [s]
+Time for  compute psimurv     = 0.36524126  [s]
+Time for  compute Vauxvcvc   = 10.14922  [s]
+Time for  compute rhor   = 0.0072921142  [s]
+Time for GEMM in  COmegaCstar        = 4.5054584 [s]
+Time for  compute MrvcEMrvc       = 4.5728643  [s]
+Time for  compute inverse       = 1.8227679  [s]
+Time for  compute psiinvepsdotr      = 2.70767  [s]
+Time for  compute VCH      = 0.75964701  [s]
+Time for  compute Vaux_vcvs     = 13.9655  [s]
+Time for  compute Vaux_vsvs     = 18.517109  [s]
+Time for  compute W1     = 0.4327217  [s]
+Time for  compute psiMuvs_2D    = 0.014339808  [s]
+Time for  compute W1dotvsvs    = 0.070591521  [s]
+Time for  compute Ex    = 0.13388481  [s]
+Time for  compute Esx    = 0.12674301  [s]
+
+*********************************************************************
+GW Result
+*********************************************************************
+
+
+the quasiparticle band gap is 10.959091 eV 
+Total Time for Khatri-Rao product         = 0  [s]
+Total Time for FFT         = 0.67742079  [s]
+Total Time for Gemm       = 50.554288  [s]
+Total Time for inverse         = 1.8227679  [s]
+Total Time for MPI        = 5.2524925  [s]
+Total Time for Lacpy         = 0.050414596  [s]
+Total Time for Gemm         = 50.554288  [s]
+Total Time for ISDF         = 25.873058  [s]
+
+Total time for GW                = 84.698139 [s]
+esdfParam.ipTypeCoulomb_truncspherical_truncation
+Time for Coulomb interaction       = 0.0040978566  [s]
+rkvc= 8704rkvv= 8704rkcc= 8704
+Time for ISDFVC       = 7.9996905  [s]
+Time for ISDFCC       = 8.3116967  [s]
+Time for ISDFVV       = 7.5046108  [s]
+Time for  FFTR2C after ISDF       = 0.53893411  [s]
+Time for Vaux_vcvcH      = 10.925216  [s]
+Time for generateimandre      = 2.4447871  [s]
+Time for Vaux_vcvc      = 10.111508  [s]
+Time for GEMM in  COmegaCstar        = 4.1158493 [s]
+Time for  compute MrvcEMrvc       = 4.1681062  [s]
+eps = -1.0572116e-16
+Time for Vaux_vcvv_2D     = 9.4363875  [s]
+Time for Vaux_ccvv_2D    = 9.3946538  [s]
+Time for Vaux_ccvc_2D    = 9.4731133  [s]
+Time for W1_2D    = 0.23760253  [s]
+Time for psiaux    = 0.022173397  [s]
+iter = 1
+--------------------------------------------------------------
+Start calculation of Residual
+End calculation of Residual
+Time for Residual  is 0.077903286  [s]
+resMax = 0.00094666192 resMin = 0.00061669305
+Begin calculation of precondition
+End calculation of precondition
+Time for precondition is 0.0011973567  [s]
+Begin calculation of HX
+Exchange
+Diag
+Direct
+End calculation of HX
+Time for HX is 1.3255299  [s]
+Begin calculation of A
+End calculation of A
+Time for A is 0.0016197376  [s]
+Begin calculation of B
+End calculation of B
+Time for B is 0.001114767  [s]
+Time for update X and P is 0.0017884187  [s]
+Time for update HX and HP is 0.00069437921  [s]
+iter = 2
+--------------------------------------------------------------
+Start calculation of Residual
+End calculation of Residual
+Time for Residual  is 0.022117935  [s]
+resMax = 0.00020479028 resMin = 0.00016090431
+Begin calculation of precondition
+End calculation of precondition
+Time for precondition is 0.00051582977  [s]
+Begin calculation of HX
+Exchange
+Diag
+Direct
+End calculation of HX
+Time for HX is 1.3657228  [s]
+Begin calculation of A
+End calculation of A
+Time for A is 0.0035604946  [s]
+Begin calculation of B
+End calculation of B
+Time for B is 0.0021720603  [s]
+Time for update X and P is 0.0011766329  [s]
+Time for update HX and HP is 0.0011875331  [s]
+iter = 3
+--------------------------------------------------------------
+Start calculation of Residual
+End calculation of Residual
+Time for Residual  is 0.0051897541  [s]
+resMax = 0.56270064 resMin = 6.7780291e-07
+Begin calculation of precondition
+End calculation of precondition
+Time for precondition is 0.00054555759  [s]
+Begin calculation of HX
+Exchange
+Diag
+Direct
+End calculation of HX
+Time for HX is 1.4196605  [s]
+Begin calculation of A
+End calculation of A
+Time for A is 0.0032326989  [s]
+Begin calculation of B
+End calculation of B
+Time for B is 0.0023711845  [s]
+Time for update X and P is 0.0011200979  [s]
+Time for update HX and HP is 0.0011325777  [s]
+iter = 4
+--------------------------------------------------------------
+Start calculation of Residual
+End calculation of Residual
+Time for Residual  is 0.0018215254  [s]
+resMax = 0.23546696 resMin = 3.8737557e-09
+Begin calculation of precondition
+End calculation of precondition
+Time for precondition is 0.00054444745  [s]
+Begin calculation of HX
+Exchange
+Diag
+Direct
+End calculation of HX
+Time for HX is 1.5018457  [s]
+Begin calculation of A
+End calculation of A
+Time for A is 0.0032378957  [s]
+Begin calculation of B
+End calculation of B
+Time for B is 0.0022284649  [s]
+Time for update X and P is 0.0011257306  [s]
+Time for update HX and HP is 0.0011178814  [s]
+iter = 5
+--------------------------------------------------------------
+Start calculation of Residual
+End calculation of Residual
+Time for Residual  is 0.0014055893  [s]
+resMax = 0.041698177 resMin = 6.4331634e-10
+Begin calculation of precondition
+End calculation of precondition
+Time for precondition is 0.00053773075  [s]
+Begin calculation of HX
+Exchange
+Diag
+Direct
+End calculation of HX
+Time for HX is 1.5978697  [s]
+Begin calculation of A
+End calculation of A
+Time for A is 0.0031891726  [s]
+Begin calculation of B
+End calculation of B
+Time for B is 0.0024098456  [s]
+Time for update X and P is 0.0012239814  [s]
+Time for update HX and HP is 0.0011287928  [s]
+
+After 5 iterations, LOBPCG did not converge. 
+The maximum norm of the residual is 0.041698177
+
+The minimum norm of the residual is 6.4331634e-10
+
+Time for LOBPCG in PWDFT is 8.7036441
+
+Total Time for ISDF         = 23.815998  [s]
+Total Time for FFT         = 0.53893411  [s]
+Total Time for Gemm      = 61.472493  [s]
+Total Time for inverse         = 1.2614799  [s]
+Total Time for MPI       = 3.7274366  [s]
+Total Time for Lacpy         = 0.013901453  [s]
+Total Time for Syevd         = 0.0047724657  [s]
+Total Time for HX         = 8.5413598  [s]
+
+Total time for BSE                = 91.288754 [s]

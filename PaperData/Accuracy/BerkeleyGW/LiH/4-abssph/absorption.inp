@@ -1,0 +1,19 @@
+energy_resolution 0.01
+number_cond_bands_coarse 160
+number_cond_bands_fine 160
+number_val_bands_coarse 32
+number_val_bands_fine 32
+
+no_symmetries_coarse_grid
+no_symmetries_fine_grid
+no_symmetries_shifted_grid
+
+screening_semiconductor
+use_momentum
+spin_singlet
+spherical_truncation
+coulomb_truncation_radius 5
+skip_interpolation
+#full_bse
+#cell_box_truncation
+eqp_corrections

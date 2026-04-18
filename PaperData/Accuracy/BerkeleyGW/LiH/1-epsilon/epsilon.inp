@@ -1,0 +1,20 @@
+epsilon_cutoff 50.0
+
+number_bands 192
+
+spherical_truncation
+coulomb_truncation_radius 5.0
+#Bohr
+
+frequency_dependence 0
+#delta_frequency 0.01
+
+write_vcoul
+
+
+
+
+
+begin qpoints
+  0.000000000  0.000000000  0.000000000  1.0  1
+end
