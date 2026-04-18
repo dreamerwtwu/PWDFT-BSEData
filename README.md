@@ -1,1 +1,2 @@
 # PWDFT-BSEData
+This repository contains the input and output files related to the results in the paper. The input files include `config.yaml` and `BIN` files, and the output file is `statfile.0`. The physical results reported in the paper can be found under the keywords `the quasiparticle band gap is` and `excitation# = 0  eigValS =`. The timing data can be found under `Total time for GW` and `Total time for BSE`, along with their respective sub-timings.
